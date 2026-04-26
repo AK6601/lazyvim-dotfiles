@@ -1,6 +1,7 @@
-# AK6601's Custom LazyVim Configuration
+# 🌌 AK6601's LazyVim Dotfiles
 
-This is an archive of my Neovim configuration. It is built on the **LazyVim** framework and optimized for high-performance web development and Markdown writing.
+This is my custom Neovim configuration archive.
+ It is built on the **LazyVim** framework and optimized for high-performance web development and Markdown writing.
 
 ## Highlights
 
